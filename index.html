@@ -467,7 +467,7 @@ body:not(.home) .photo{height:190px}body:not(.home) .photo .total{bottom:16px}bo
 273,7/26/2025,"300,000",Interior work,Prashanth,Direct bank transfer,,BAVA HOUSE
 274,7/28/2025,"15,000",Quarts work Labor,Haneefa,transfered by sanfi gpay(hashir account),,BAVA HOUSE
 275,7/28/2025,"11,610",LANDSCAPING- INTERLOCK,Shakthi,leveling - by Shakthi team for interlock work,G pay done from umma account,BAVA HOUSE
-276,7/17/2025,"40,000",Flooring,Manu Mash,Direct Bank Transfer
+276,7/17/2025,"40,000",Flooring,Manu Mash,Direct Bank Transfer,,BAVA HOUSE
 277,7/29/2025,"10,000",Flooring,Manu Mash,,G pay done from sanfi account received from anwar,BAVA HOUSE
 278,7/29/2025,"5,750",LANDSCAPING- INTERLOCK,Shakthi,leveling,G pay done from sanfi account received from anwar,BAVA HOUSE
 279,7/30/2025,"50,000",Aluminium Frame,SAMORA,Direct bank transfer,,BAVA HOUSE
@@ -625,15 +625,34 @@ body:not(.home) .photo{height:190px}body:not(.home) .photo .total{bottom:16px}bo
 430,10/23/2026,"313,000",Flooring,Classic Tiles,,,HASHIR HOUSE
 431,10/31/2026,"25,400",Electrical fittings,HILITE,,,HASHIR HOUSE
 432,10/31/2026,"10,920",CCTV,Mujeeb,,,HASHIR HOUSE
-433
-434</script>
+433,11/04/2026,900,paint material,Jazeera paint,,G pay,HASHIR HOUSE
+434,11/04/2026,460,paint material,Kammu kaka,,G pay,HASHIR HOUSE
+435,11/08/2026,12950,Step work,Subeesh,Stone purchased,G pay,HASHIR HOUSE
+436,11/10/2026,890,paint material,Jazeera paint,,G pay,HASHIR HOUSE
+437,11/14/2026,7900,Step work,shibili,Msand and metal,G pay,HASHIR HOUSE
+438,11/19/2026,9050,Step work,shibili,Labor amount,G pay,HASHIR HOUSE
+439,11/24/2026,30000,Tress work,Bilas Build Ware,,G pay,HASHIR HOUSE
+440,11/04/2026,500,paint material,Jazeera paint,,G pay,HASHIR HOUSE
+441,12/01/2026,4098,Plumbing items,Bavaka Shop Panakkad,,G pay,HASHIR HOUSE
+442,12/02/2026,700,Hardware,Kammu kaka,,G pay,HASHIR HOUSE
+443,12/03/2026,15000,Tress work,Jamshi,Labour for truss work,G pay,HASHIR HOUSE
+444,12/03/2026,360,Tress work,Bilas Build Ware,Transport of truss material,G pay,HASHIR HOUSE
+445,12/03/2026,1250,paint material,Jazeera paint,,G pay,HASHIR HOUSE
+446,12/04/2026,2100,Painting labour,Rafi,Labour charge,G pay,HASHIR HOUSE
+447,12/06/2026,150,Hardware,Kammu kaka,,G pay,HASHIR HOUSE
+448,12/07/2026,914,Hardware,Kammu kaka,,G pay,HASHIR HOUSE
+449,12/08/2026,10000,Tress work,Jamshi,Labour for truss work,G pay,HASHIR HOUSE
+450,12/08/2026,18904,Tress work,Bilas Build Ware,Material for truss work,G pay,HASHIR HOUSE
+451,12/24/2026,300,Rain gutter,Abdul kareem,Transportation,G pay,HASHIR HOUSE
+452,12/24/2026,10400,Rain gutter,Abdul kareem,,G pay,HASHIR HOUSE
+453,12/26/2026,800,paint material,Jazeera paint,,G pay,HASHIR HOUSE</script>
 <script>
 "use strict";
 const SOURCES={
   pub:"https://docs.google.com/spreadsheets/d/e/2PACX-1vSljyZg5blbmLqUpOhoS2jwkNsbfZngDVa1POiQzpxGHRNpq3f3BXZNNioi0Zl53dh0T5FAH2wDMd9A/pub?output=csv",
   id:"119NH82jKCBn1hZytOUkYkNkpJEiBYAXFv46e1mUigRw"
 };
-const REFRESH_MIN=5, SNAPSHOT_DATE="26 Nov 2026";
+const REFRESH_MIN=5, SNAPSHOT_DATE="26 Dec 2026";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
@@ -665,7 +684,7 @@ const WORK_RULES=[
 [/putty|paint/,"Painting & putty"],[/floor|^tiles$|quart|clad/,"Flooring, tiles & cladding"],[/door|upvc|alumin|glass/,"Doors, windows & glass"],
 [/interior/,"Interior work"],[/stair/,"Staircase"],[/polish/,"Polishing"],[/curtain/,"Curtains"],[/^ac$/,"Air conditioning"],[/cctv/,"CCTV"],
 [/gutter/,"Rain gutter"],[/wood/,"Wood"],[/cater|shamiyana|generator/,"Function & catering"],[/supervision/,"Supervision charge"],[/clean|other/,"Permits, cleaning & other"]];
-const CON_RULES=[[/shibil/,"Shibili"],[/shabee?b/,"Shabeeb"],[/sub+h?ee?sh/,"Subeesh"],[/cherr/,"Cherri"],[/medan|\bsalam\b/,"Medan Salam"],[/hi\s*lite/,"HiLite"],[/muneer/,"Muneer Zubair"],[/\brafi\b/,"Rafi"],[/bakkah/,"Bakkah Leak Clinic"],[/black\s*di/,"Black Diamond Metals"],[/abc/,"ABC Paints"],[/home\s*stone/,"Home Stone"],[/mujee?b/,"Mujeeb"],[/aalam/,"Aalam"],[/appello/,"Azeez Appello"],[/kpm/,"KPM Sanitary"],[/samora/,"Samora"],[/aj assoc/,"AJ Associates"],[/s\.?a\.? roof/,"S.A. Roofings"],[/vk metal/,"VK Metals"],[/sharafu/,"Sharafudheen"]];
+const CON_RULES=[[/shibil/,"Shibili"],[/shabee?b/,"Shabeeb"],[/sub+h?ee?sh/,"Subeesh"],[/cherr/,"Cherri"],[/medan|\bsalam\b/,"Medan Salam"],[/hi\s*lite/,"HiLite"],[/muneer/,"Muneer Zubair"],[/\brafi\b/,"Rafi"],[/bil+as?\b|bil+a?s?\s*build/,"Bilas Build Ware"],[/jam+shi/,"Jamshi"],[/bakkah/,"Bakkah Leak Clinic"],[/black\s*di/,"Black Diamond Metals"],[/abc/,"ABC Paints"],[/home\s*stone/,"Home Stone"],[/mujee?b/,"Mujeeb"],[/aalam/,"Aalam"],[/appello/,"Azeez Appello"],[/kpm/,"KPM Sanitary"],[/samora/,"Samora"],[/aj assoc/,"AJ Associates"],[/s\.?a\.? roof/,"S.A. Roofings"],[/vk metal/,"VK Metals"],[/sharafu/,"Sharafudheen"]];
 const title=s=>s.toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase());
 function norm(raw,rules){const t=raw.toLowerCase().trim();if(!t)return "Not stated";const h=rules.find(r=>r[0].test(t));return h?h[1]:title(raw.trim())}
 function payMode(t){t=t.toLowerCase();if(/cheque/.test(t))return "Cheque";if(/atm/.test(t))return "Cash from ATM";if(/bank|nri|online transfer|direct transfer/.test(t))return "Bank transfer";if(/g\s?pa(y|id)|google pay|upi/.test(t))return "GPay / UPI";if(/cash transf+er/.test(t))return "Bank transfer";if(/cash/.test(t))return "Cash";if(/transf+er|account/.test(t))return "Bank transfer";return "Not stated"}
@@ -691,7 +710,12 @@ function build(table){
 let DATA=[],SKIPPED=[],tab="overview",ledgerRows=[],liveAt=null,manual=false,busy=false;
 const F={project:"",year:"",work:"",con:"",text:""},sorts={};
 const snapshot=()=>build(parseCSV($("#snapshot").textContent.trim()));
-function apply(d){DATA=d.rows;SKIPPED=d.skipped;fillFilters();render()}
+/* Optional: entries not yet in the sheet can be listed here, one per line under the header. A matching sheet row (same house, amount and contractor, from 1 Nov 2026) gets this date; if the sheet has no such row, the entry is added. */
+const EXTRA_CSV=`S/N,Date,Amt Paid,Work,Contractor,Remarks,Transaction details,PROJECT NAME`;
+function withExtra(rows){if(!/\n\s*\S/.test(EXTRA_CSV))return rows;rows=rows.slice();const k=r=>[r.proj,r.amt,r.con].join("|").toLowerCase(),used=new Set(),from=Date.UTC(2026,10,1);
+  build(parseCSV(EXTRA_CSV)).rows.forEach(e=>{const i=rows.findIndex((r,n)=>!used.has(n)&&r.date&&+r.date>=from&&k(r)===k(e));
+    if(i>=0){used.add(i);rows[i]=Object.assign({},rows[i],{date:e.date,rawDate:e.rawDate})}else{rows.push(e);used.add(rows.length-1)}});return rows}
+function apply(d){DATA=withExtra(d.rows);SKIPPED=d.skipped;fillFilters();render()}
 function timeout(p,ms){return Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(new Error("timed out")),ms))])}
 async function csv(url){const r=await timeout(fetch(url,{cache:"no-store"}),12000);if(!r.ok)throw new Error("HTTP "+r.status);const t=await timeout(r.text(),12000);if(/^\s*</.test(t))throw new Error("not CSV");return build(parseCSV(t))}
 function gviz(){return new Promise((res,rej)=>{const cb="__gv"+Date.now(),s=document.createElement("script");
@@ -705,7 +729,7 @@ function banner(t){$("#banner").style.display=t?"block":"none";$("#bannerText").
 async function sync(){
   if(busy)return;busy=true;manual=false;status("Syncing with Google Sheets…",false);
   const tries=[()=>csv(SOURCES.pub+"&_="+Date.now()),()=>csv("https://docs.google.com/spreadsheets/d/"+SOURCES.id+"/export?format=csv"),gviz];
-  for(const t of tries){try{const d=await t();if(manual)break;apply(d);liveAt=new Date();status("Live: "+d.rows.length+" payments, synced "+liveAt.toLocaleTimeString("en-IN",{hour:"2-digit",minute:"2-digit"}),true);banner("");busy=false;return}catch(e){console.warn("Source failed:",e.message)}}
+  for(const t of tries){try{const d=await t();if(manual)break;apply(d);liveAt=new Date();status("Live: "+DATA.length+" payments, synced "+liveAt.toLocaleTimeString("en-IN",{hour:"2-digit",minute:"2-digit"}),true);banner("");busy=false;return}catch(e){console.warn("Source failed:",e.message)}}
   busy=false;if(manual)return;
   if(liveAt){status("Offline: showing data from "+liveAt.toLocaleTimeString("en-IN"),false);banner("The latest refresh failed. The figures are from the last successful sync.")}
   else{status("Saved copy: "+DATA.length+" payments",false);banner("Live sync did not connect, so this shows a saved copy taken on "+SNAPSHOT_DATE+" ("+DATA.length+" payments). Check your internet and that the sheet is still published, or use Load CSV file.")}
